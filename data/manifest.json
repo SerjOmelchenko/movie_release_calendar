@@ -4439,6 +4439,18 @@
     "previousSlugs": [],
     "certification": null
   },
+  "161523": {
+    "title": "As Libertinas",
+    "slug": "as-libertinas",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "161530": {
+    "title": "Audácia!",
+    "slug": "audacia",
+    "previousSlugs": [],
+    "certification": null
+  },
   "162767": {
     "title": "Serpentine Dance",
     "slug": "serpentine-dance",
@@ -4475,6 +4487,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "165363": {
+    "title": "O Paraíso Proibido",
+    "slug": "o-paraiso-proibido",
+    "previousSlugs": [],
+    "certification": null
+  },
   "165432": {
     "title": "The Elephant God",
     "slug": "the-elephant-god",
@@ -4508,6 +4526,12 @@
   "167129": {
     "title": "Solution No. 1",
     "slug": "solution-no-1",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "167452": {
+    "title": "Sede de Amar (Capuzes Negros)",
+    "slug": "sede-de-amar-capuzes-negros",
     "previousSlugs": [],
     "certification": null
   },
@@ -4613,6 +4637,12 @@
     "previousSlugs": [
       "the-brink-of-war"
     ],
+    "certification": null
+  },
+  "196023": {
+    "title": "Two Streams",
+    "slug": "two-streams",
+    "previousSlugs": [],
     "certification": null
   },
   "197252": {
@@ -4940,9 +4970,11 @@
     "certification": null
   },
   "266107": {
-    "title": "The Story of a Soldier",
-    "slug": "the-story-of-a-soldier",
-    "previousSlugs": [],
+    "title": "Soldier’s Story",
+    "slug": "soldier-s-story",
+    "previousSlugs": [
+      "the-story-of-a-soldier"
+    ],
     "certification": null
   },
   "266290": {
@@ -10374,9 +10406,11 @@
     "certification": null
   },
   "1001016": {
-    "title": "Fief",
-    "slug": "fief",
-    "previousSlugs": [],
+    "title": "Turf",
+    "slug": "turf",
+    "previousSlugs": [
+      "fief"
+    ],
     "certification": null
   },
   "1001030": {
@@ -11423,6 +11457,12 @@
   "1053583": {
     "title": "8",
     "slug": "8",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1053962": {
+    "title": "Stage 5",
+    "slug": "stage-5",
     "previousSlugs": [],
     "certification": null
   },
@@ -15523,6 +15563,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1206211": {
+    "title": "Notre Dames",
+    "slug": "notre-dames",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1206628": {
     "title": "The Third Parent",
     "slug": "the-third-parent",
@@ -17682,6 +17728,12 @@
   "1249202": {
     "title": "Trust Me, I'm a Doctor",
     "slug": "trust-me-i-m-a-doctor",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1249203": {
+    "title": "Geni and the Zeppelin",
+    "slug": "geni-and-the-zeppelin",
     "previousSlugs": [],
     "certification": null
   },
@@ -22389,9 +22441,11 @@
     "certification": null
   },
   "1324893": {
-    "title": "Cinco Júlias",
-    "slug": "cinco-julias",
-    "previousSlugs": [],
+    "title": "Five Júlias",
+    "slug": "five-julias",
+    "previousSlugs": [
+      "cinco-julias"
+    ],
     "certification": null
   },
   "1324923": {
@@ -29964,6 +30018,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1431162": {
+    "title": "Janaadesh – The Broken Verdict",
+    "slug": "janaadesh-the-broken-verdict",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1431247": {
     "title": "Crybaby Bridge",
     "slug": "crybaby-bridge",
@@ -34553,6 +34613,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1473737": {
+    "title": "The Return of Stanley Atwell",
+    "slug": "the-return-of-stanley-atwell",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1473784": {
     "title": "Bunker",
     "slug": "bunker",
@@ -35359,6 +35425,12 @@
   "1479691": {
     "title": "Pretty Young Love",
     "slug": "pretty-young-love",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1479713": {
+    "title": "Im Schatten der Bilder",
+    "slug": "im-schatten-der-bilder",
     "previousSlugs": [],
     "certification": null
   },
@@ -36215,9 +36287,11 @@
     "certification": null
   },
   "1485702": {
-    "title": "GUR: Code \"Sikora\"",
-    "slug": "gur-code-sikora",
-    "previousSlugs": [],
+    "title": "DIU. Code: SYKORA",
+    "slug": "diu-code-sykora",
+    "previousSlugs": [
+      "gur-code-sikora"
+    ],
     "certification": null
   },
   "1486012": {
@@ -43365,6 +43439,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1541982": {
+    "title": "Àvia el jardín de la memoria",
+    "slug": "avia-el-jardin-de-la-memoria",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1542021": {
     "title": "Mystik",
     "slug": "mystik",
@@ -49074,6 +49154,12 @@
   "1577498": {
     "title": "Después de Kim",
     "slug": "despues-de-kim",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1577569": {
+    "title": "NightLong",
+    "slug": "nightlong",
     "previousSlugs": [],
     "certification": null
   },
@@ -66412,10 +66498,11 @@
     "certification": null
   },
   "1638741": {
-    "title": "Man of Valor",
-    "slug": "man-of-valor",
+    "title": "Sgt. Haane",
+    "slug": "sgt-haane",
     "previousSlugs": [
-      "sgt-haane"
+      "sgt-haane",
+      "man-of-valor"
     ],
     "certification": null
   },
@@ -77384,6 +77471,12 @@
     ],
     "certification": null
   },
+  "1654381": {
+    "title": "Slonimsky Interlude",
+    "slug": "slonimsky-interlude",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1654386": {
     "title": "When Cheese Is On Sale",
     "slug": "when-cheese-is-on-sale",
@@ -83144,6 +83237,12 @@
   "1662708": {
     "title": "Red Delicious",
     "slug": "red-delicious",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1662715": {
+    "title": "That's Her",
+    "slug": "that-s-her",
     "previousSlugs": [],
     "certification": null
   },
@@ -89797,6 +89896,12 @@
   "1687868": {
     "title": "De Grote Mensen Stad",
     "slug": "de-grote-mensen-stad",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1687877": {
+    "title": "Gift",
+    "slug": "gift",
     "previousSlugs": [],
     "certification": null
   },
@@ -97419,6 +97524,12 @@
   "1705690": {
     "title": "Meglio tardi che mai",
     "slug": "meglio-tardi-che-mai",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1705701": {
+    "title": "Ant Hill",
+    "slug": "ant-hill",
     "previousSlugs": [],
     "certification": null
   },
@@ -119619,6 +119730,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1748813": {
+    "title": "Entrarão na Minha Casa, Roubarão Tudo",
+    "slug": "entrarao-na-minha-casa-roubarao-tudo",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1748819": {
     "title": "A Special Day",
     "slug": "a-special-day",
@@ -128606,6 +128723,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1769277": {
+    "title": "Santa's Last Christmas",
+    "slug": "santa-s-last-christmas",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1769279": {
     "title": "Keep",
     "slug": "keep",
@@ -135124,9 +135247,11 @@
     "certification": null
   },
   "1785084": {
-    "title": "Conversa Açorda",
+    "title": "Conversa-Açorda",
     "slug": "conversa-acorda",
-    "previousSlugs": [],
+    "previousSlugs": [
+      "conversa-acorda"
+    ],
     "certification": null
   },
   "1785095": {
@@ -141172,9 +141297,11 @@
     "certification": null
   },
   "1799525": {
-    "title": "An Inseparable Christmas",
-    "slug": "an-inseparable-christmas",
-    "previousSlugs": [],
+    "title": "A Very Merry Detour",
+    "slug": "a-very-merry-detour",
+    "previousSlugs": [
+      "an-inseparable-christmas"
+    ],
     "certification": null
   },
   "1799526": {
@@ -148363,6 +148490,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1820552": {
+    "title": "Pishtaco",
+    "slug": "pishtaco",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1820566": {
     "title": "Gym “Hometown Hero” Doc",
     "slug": "gym-hometown-hero-doc",
@@ -151033,6 +151166,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1828872": {
+    "title": "Piscodelia",
+    "slug": "piscodelia",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1828875": {
     "title": "Lumen",
     "slug": "lumen",
@@ -151058,9 +151197,11 @@
     "certification": null
   },
   "1828919": {
-    "title": "Earnest Featherheart and the Tale of The Treasure on Tortoise Island",
-    "slug": "earnest-featherheart-and-the-tale-of-the-treasure-on-tortoise-island",
-    "previousSlugs": [],
+    "title": "Ernest Featherheart and the Tale of The Treasure on Tortoise Island",
+    "slug": "ernest-featherheart-and-the-tale-of-the-treasure-on-tortoise-island",
+    "previousSlugs": [
+      "earnest-featherheart-and-the-tale-of-the-treasure-on-tortoise-island"
+    ],
     "certification": null
   },
   "1828921": {
@@ -151331,6 +151472,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1830664": {
+    "title": "Learning Love",
+    "slug": "learning-love",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1830763": {
     "title": "Minnum Oar Iravu",
     "slug": "minnum-oar-iravu",
@@ -151576,8 +151723,8 @@
     "certification": null
   },
   "1832527": {
-    "title": "THIS SYMPHONY MAY CONTAIN HOPE.",
-    "slug": "this-symphony-may-contain-hope",
+    "title": "RAYE: THIS SYMPHONY MAY CONTAIN HOPE.",
+    "slug": "raye-this-symphony-may-contain-hope",
     "previousSlugs": [
       "raye-this-symphony-may-contain-hope",
       "this-symphony-may-contain-hope"
@@ -153252,6 +153399,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1848093": {
+    "title": "The Breaking News",
+    "slug": "the-breaking-news",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1848098": {
     "title": "Chinamperos",
     "slug": "chinamperos",
@@ -154732,6 +154885,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1859394": {
+    "title": "Inter Mortuos",
+    "slug": "inter-mortuos",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1859411": {
     "title": "Asante Nyuki (Thank You, Bees)",
     "slug": "asante-nyuki-thank-you-bees",
@@ -155432,6 +155591,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1863395": {
+    "title": "BOM DIA, CINEMA",
+    "slug": "bom-dia-cinema",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1863399": {
     "title": "倒“忌”时",
     "slug": "movie-1863399",
@@ -155612,6 +155777,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1866378": {
+    "title": "The Rick Pack",
+    "slug": "the-rick-pack",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1866527": {
     "title": "Taxi to Heaven",
     "slug": "taxi-to-heaven",
@@ -155645,6 +155816,12 @@
   "1866872": {
     "title": "Leftovers",
     "slug": "leftovers",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1866899": {
+    "title": "Operation Nightfall",
+    "slug": "operation-nightfall",
     "previousSlugs": [],
     "certification": null
   },
@@ -155687,6 +155864,12 @@
   "1867101": {
     "title": "Blue Sock",
     "slug": "blue-sock",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1867158": {
+    "title": "Escort Storm",
+    "slug": "escort-storm",
     "previousSlugs": [],
     "certification": null
   },
@@ -155948,6 +156131,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1870786": {
+    "title": "The Blue Zones Evolution",
+    "slug": "the-blue-zones-evolution",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1871046": {
     "title": "Between us",
     "slug": "between-us-1871046",
@@ -155981,6 +156170,12 @@
   "1872702": {
     "title": "True Blue",
     "slug": "true-blue",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1872743": {
+    "title": "Unseen",
+    "slug": "unseen-2027",
     "previousSlugs": [],
     "certification": null
   },
@@ -156039,9 +156234,11 @@
     "certification": null
   },
   "1873131": {
-    "title": "The Children from Silverstreet 3",
-    "slug": "the-children-from-silverstreet-3",
-    "previousSlugs": [],
+    "title": "The Children from Silver Street 3",
+    "slug": "the-children-from-silver-street-3",
+    "previousSlugs": [
+      "the-children-from-silverstreet-3"
+    ],
     "certification": null
   },
   "1873135": {
@@ -156068,9 +156265,21 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1873295": {
+    "title": "WE BELONG",
+    "slug": "we-belong-2027",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1873338": {
     "title": "Death Before Dawn",
     "slug": "death-before-dawn",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1873342": {
+    "title": "Niche: A Documentary",
+    "slug": "niche-a-documentary",
     "previousSlugs": [],
     "certification": null
   },
@@ -156083,6 +156292,12 @@
   "1874201": {
     "title": "Rumsigma",
     "slug": "rumsigma",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1874324": {
+    "title": "Nils: The New Adventure",
+    "slug": "nils-the-new-adventure",
     "previousSlugs": [],
     "certification": null
   },
@@ -156122,9 +156337,21 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1874441": {
+    "title": "Dynamo: SEDM",
+    "slug": "dynamo-sedm",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1874444": {
     "title": "One With the Sea",
     "slug": "one-with-the-sea",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1874446": {
+    "title": "A Sacred Pig",
+    "slug": "a-sacred-pig",
     "previousSlugs": [],
     "certification": null
   },
@@ -156176,6 +156403,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1874716": {
+    "title": "ICONOFIL",
+    "slug": "iconofil",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1874718": {
     "title": "What Remains",
     "slug": "what-remains-",
@@ -156199,14 +156432,22 @@
     "certification": null
   },
   "1874744": {
-    "title": "Untitled Shane Hagan Western",
-    "slug": "untitled-shane-hagan-western",
-    "previousSlugs": [],
+    "title": "The Final Hurrah",
+    "slug": "the-final-hurrah",
+    "previousSlugs": [
+      "untitled-shane-hagan-western"
+    ],
     "certification": null
   },
   "1874837": {
     "title": "Short film where almost nothing happens",
     "slug": "short-film-where-almost-nothing-happens",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1874872": {
+    "title": "From Both of Us",
+    "slug": "from-both-of-us",
     "previousSlugs": [],
     "certification": null
   },
@@ -156318,6 +156559,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1875678": {
+    "title": "Zumbis Universitários",
+    "slug": "zumbis-universitarios",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1875688": {
     "title": "Blue Light",
     "slug": "blue-light",
@@ -156351,6 +156598,78 @@
   "1875854": {
     "title": "Maakosom",
     "slug": "maakosom",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1875864": {
+    "title": "Horse Movie",
+    "slug": "horse-movie",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1875865": {
+    "title": "Jardim dos Fantasmas",
+    "slug": "jardim-dos-fantasmas",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1875909": {
+    "title": "Sans Titre",
+    "slug": "sans-titre",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1875949": {
+    "title": "The Advent",
+    "slug": "the-advent",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1875999": {
+    "title": "WHAT DREAMS ARE MADE OF",
+    "slug": "what-dreams-are-made-of",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1876064": {
+    "title": "Kleur Bekennen",
+    "slug": "kleur-bekennen",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1876076": {
+    "title": "LOVESEXREGGAE",
+    "slug": "lovesexreggae",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1876168": {
+    "title": "together.",
+    "slug": "together-1876168",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1876354": {
+    "title": "Star",
+    "slug": "star",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1876522": {
+    "title": "TNA Genesis 2027",
+    "slug": "tna-genesis-2027",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1876747": {
+    "title": "Você já sonhou com esta cidade?",
+    "slug": "voce-ja-sonhou-com-esta-cidade",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1876785": {
+    "title": "Diet Lite: The Movie",
+    "slug": "diet-lite-the-movie",
     "previousSlugs": [],
     "certification": null
   }
