@@ -1325,6 +1325,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "5544": {
+    "title": "Hiroshima Mon Amour",
+    "slug": "hiroshima-mon-amour",
+    "previousSlugs": [],
+    "certification": null
+  },
   "5590": {
     "title": "Donkey Skin",
     "slug": "donkey-skin",
@@ -2498,6 +2504,12 @@
   "26495": {
     "title": "El Alamein",
     "slug": "el-alamein",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "26606": {
+    "title": "Performance",
+    "slug": "performance",
     "previousSlugs": [],
     "certification": null
   },
@@ -6948,6 +6960,12 @@
   "610123": {
     "title": "Hunted",
     "slug": "hunted",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "610336": {
+    "title": "Спутнички",
+    "slug": "movie-610336",
     "previousSlugs": [],
     "certification": null
   },
@@ -12824,6 +12842,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1111876": {
+    "title": "In Your Blood: Hoki Naiden",
+    "slug": "in-your-blood-hoki-naiden",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1112203": {
     "title": "Småstadsliv - mellan himmel och körtburkar",
     "slug": "smastadsliv-mellan-himmel-och-kortburkar",
@@ -13895,6 +13919,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1151573": {
+    "title": "MISS UNIVERSO",
+    "slug": "miss-universo",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1151766": {
     "title": "Murderer Report",
     "slug": "murderer-report",
@@ -14111,6 +14141,12 @@
   "1157322": {
     "title": "Franz",
     "slug": "franz",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1157723": {
+    "title": "Anna",
+    "slug": "anna",
     "previousSlugs": [],
     "certification": null
   },
@@ -16130,6 +16166,12 @@
   "1217928": {
     "title": "Bad Day at the Office",
     "slug": "bad-day-at-the-office",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1217929": {
+    "title": "Список грехов",
+    "slug": "movie-1217929",
     "previousSlugs": [],
     "certification": null
   },
@@ -22801,6 +22843,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1330314": {
+    "title": "Выйти из игры",
+    "slug": "movie-1330314",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1330338": {
     "title": "Suicide Tuesday",
     "slug": "suicide-tuesday",
@@ -23934,9 +23982,11 @@
     "certification": null
   },
   "1358215": {
-    "title": "Ningsih: Dendam Arwah Penghuni Pabrik",
-    "slug": "ningsih-dendam-arwah-penghuni-pabrik",
-    "previousSlugs": [],
+    "title": "Ningsih: Dendam Arwah Penghuni Pabrik Tahu",
+    "slug": "ningsih-dendam-arwah-penghuni-pabrik-tahu",
+    "previousSlugs": [
+      "ningsih-dendam-arwah-penghuni-pabrik"
+    ],
     "certification": null
   },
   "1358274": {
@@ -41202,6 +41252,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1526541": {
+    "title": "Shey Toh Ajo Bojhena",
+    "slug": "shey-toh-ajo-bojhena",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1526650": {
     "title": "Mudborn",
     "slug": "mudborn",
@@ -53729,6 +53785,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1601865": {
+    "title": "Teresa’s Body",
+    "slug": "teresa-s-body",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1601885": {
     "title": "Light Pillar",
     "slug": "light-pillar",
@@ -65043,8 +65105,8 @@
     "certification": null
   },
   "1636410": {
-    "title": "Castration Movie Chapter iii. Junior Ghosts—Premorphic Drift; a fragmentary passage",
-    "slug": "castration-movie-chapter-iii-junior-ghosts-premorphic-drift-a-fragmentary-passage",
+    "title": "Castration Movie Chapter iii.ii: Junior Ghosts—Premorphic Drift; a fragmentary passage",
+    "slug": "castration-movie-chapter-iii-ii-junior-ghosts-premorphic-drift-a-fragmentary-passage",
     "previousSlugs": [
       "castration-movie-chapter-iii-junior-ghosts-premorphic-drift-a-fragmentary-passage",
       "castration-movie-chapter-iii-ii-junior-ghosts-premorphic-drift-a-fragmentary-passage"
@@ -77474,6 +77536,12 @@
   "1654381": {
     "title": "Slonimsky Interlude",
     "slug": "slonimsky-interlude",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1654385": {
+    "title": "День рождения семьи",
+    "slug": "movie-1654385",
     "previousSlugs": [],
     "certification": null
   },
@@ -91180,6 +91248,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1690637": {
+    "title": "Canine Royale",
+    "slug": "canine-royale",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1690696": {
     "title": "Heart Set on Her",
     "slug": "heart-set-on-her",
@@ -91485,6 +91559,12 @@
   "1691590": {
     "title": "Supertramp: Crime of the Century in Concert at Hammersmith Odeon 1975",
     "slug": "supertramp-crime-of-the-century-in-concert-at-hammersmith-odeon-1975",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1691594": {
+    "title": "Fleeting Refuge",
+    "slug": "fleeting-refuge",
     "previousSlugs": [],
     "certification": null
   },
@@ -114739,6 +114819,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1739210": {
+    "title": "Donostia",
+    "slug": "donostia",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1739212": {
     "title": "Get Set Go",
     "slug": "get-set-go",
@@ -128231,6 +128317,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1768262": {
+    "title": "Mysteries of Lake Brosno",
+    "slug": "mysteries-of-lake-brosno",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1768292": {
     "title": "38. Last Point",
     "slug": "38-last-point",
@@ -140755,6 +140847,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1798529": {
+    "title": "Spectators",
+    "slug": "spectators",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1798530": {
     "title": "After The Freeze",
     "slug": "after-the-freeze",
@@ -145921,9 +146019,11 @@
     "certification": null
   },
   "1812155": {
-    "title": "Santano",
-    "slug": "santano",
-    "previousSlugs": [],
+    "title": "San Tano",
+    "slug": "san-tano",
+    "previousSlugs": [
+      "santano"
+    ],
     "certification": null
   },
   "1812177": {
@@ -148774,6 +148874,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1821316": {
+    "title": "Briciola!",
+    "slug": "briciola",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1821442": {
     "title": "Inflatable Dragons",
     "slug": "inflatable-dragons",
@@ -148845,6 +148951,12 @@
   "1821566": {
     "title": "Bigg Homies",
     "slug": "bigg-homies",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1821596": {
+    "title": "I Walk in Shoes of Dreams",
+    "slug": "i-walk-in-shoes-of-dreams",
     "previousSlugs": [],
     "certification": null
   },
@@ -149697,6 +149809,12 @@
   "1823908": {
     "title": "Trace",
     "slug": "trace",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1823910": {
+    "title": "Mandragore",
+    "slug": "mandragore",
     "previousSlugs": [],
     "certification": null
   },
@@ -151145,6 +151263,12 @@
   "1828785": {
     "title": "Iteraciones",
     "slug": "iteraciones",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1828799": {
+    "title": "Sucession",
+    "slug": "sucession",
     "previousSlugs": [],
     "certification": null
   },
@@ -152691,6 +152815,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1841887": {
+    "title": "The Den",
+    "slug": "the-den",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1841905": {
     "title": "像风一样自由",
     "slug": "movie-1841905",
@@ -153137,6 +153267,12 @@
     "previousSlugs": [
       "movie-1847156"
     ],
+    "certification": null
+  },
+  "1847182": {
+    "title": "Pasukan Klepon",
+    "slug": "pasukan-klepon",
+    "previousSlugs": [],
     "certification": null
   },
   "1847183": {
@@ -153605,6 +153741,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1849854": {
+    "title": "Hemligheten bakom Solsidan",
+    "slug": "hemligheten-bakom-solsidan",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1849862": {
     "title": "Eli",
     "slug": "eli",
@@ -153847,6 +153989,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1853122": {
+    "title": "Something's Wrong with Sarah",
+    "slug": "something-s-wrong-with-sarah",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1853279": {
     "title": "Hosted by AI",
     "slug": "hosted-by-ai",
@@ -154005,6 +154153,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1854843": {
+    "title": "Der große Wurf",
+    "slug": "der-gro-e-wurf",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1854914": {
     "title": "Sole Survivor",
     "slug": "sole-survivor",
@@ -154104,6 +154258,12 @@
   "1855347": {
     "title": "The 'Other' Taylor Swift",
     "slug": "the-other-taylor-swift",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1855495": {
+    "title": "The Distance",
+    "slug": "the-distance",
     "previousSlugs": [],
     "certification": null
   },
@@ -155579,6 +155739,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1863280": {
+    "title": "Violet Hearts",
+    "slug": "violet-hearts",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1863311": {
     "title": "Ped Chalta Hai",
     "slug": "ped-chalta-hai",
@@ -155927,6 +156093,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1869861": {
+    "title": "EXPERT",
+    "slug": "expert",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1870036": {
     "title": "Cheminova",
     "slug": "cheminova",
@@ -156241,6 +156413,12 @@
     ],
     "certification": null
   },
+  "1873133": {
+    "title": "A Divina Comédia: Inferno",
+    "slug": "a-divina-comedia-inferno-2026",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1873135": {
     "title": "La Vénus électrique",
     "slug": "la-venus-electrique-2027",
@@ -156445,6 +156623,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1874850": {
+    "title": "Gros comme une maison",
+    "slug": "gros-comme-une-maison",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1874872": {
     "title": "From Both of Us",
     "slug": "from-both-of-us",
@@ -156478,6 +156662,12 @@
   "1875019": {
     "title": "Cheranaattu Yaanai Thantham",
     "slug": "cheranaattu-yaanai-thantham",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1875035": {
+    "title": "On ne fait pas de fromage sans taper un flic",
+    "slug": "on-ne-fait-pas-de-fromage-sans-taper-un-flic",
     "previousSlugs": [],
     "certification": null
   },
@@ -156538,6 +156728,12 @@
   "1875159": {
     "title": "Greener Days Ahead",
     "slug": "greener-days-ahead",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1875234": {
+    "title": "The Ian Channel x My Little Pony Crossover",
+    "slug": "the-ian-channel-x-my-little-pony-crossover",
     "previousSlugs": [],
     "certification": null
   },
@@ -156613,6 +156809,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1875896": {
+    "title": "Loud",
+    "slug": "loud",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1875909": {
     "title": "Sans Titre",
     "slug": "sans-titre",
@@ -156626,9 +156828,11 @@
     "certification": null
   },
   "1875999": {
-    "title": "WHAT DREAMS ARE MADE OF",
-    "slug": "what-dreams-are-made-of",
-    "previousSlugs": [],
+    "title": "Love Hurts",
+    "slug": "love-hurts",
+    "previousSlugs": [
+      "what-dreams-are-made-of"
+    ],
     "certification": null
   },
   "1876064": {
@@ -156655,21 +156859,77 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1876373": {
+    "title": "Marvel's Doctor Doom vs. Avengers",
+    "slug": "marvel-s-doctor-doom-vs-avengers",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1876522": {
     "title": "TNA Genesis 2027",
     "slug": "tna-genesis-2027",
     "previousSlugs": [],
     "certification": null
   },
-  "1876747": {
-    "title": "Você já sonhou com esta cidade?",
-    "slug": "voce-ja-sonhou-com-esta-cidade",
+  "1876592": {
+    "title": "Sihr",
+    "slug": "sihr",
     "previousSlugs": [],
+    "certification": null
+  },
+  "1876747": {
+    "title": "Have you ever dreamed of this city?",
+    "slug": "have-you-ever-dreamed-of-this-city",
+    "previousSlugs": [
+      "voce-ja-sonhou-com-esta-cidade"
+    ],
     "certification": null
   },
   "1876785": {
     "title": "Diet Lite: The Movie",
     "slug": "diet-lite-the-movie",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1876896": {
+    "title": "i know...",
+    "slug": "i-know",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1876940": {
+    "title": "Empeleitada",
+    "slug": "empeleitada",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1877015": {
+    "title": "Marina Abramović's Balkan Erotic Epic",
+    "slug": "marina-abramovic-s-balkan-erotic-epic",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1877042": {
+    "title": "4",
+    "slug": "4-1877042",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1877222": {
+    "title": "Cora",
+    "slug": "cora",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1877852": {
+    "title": "On Set of Dune: Part Three",
+    "slug": "on-set-of-dune-part-three",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1878018": {
+    "title": "André Rieu’s 2027 Summer Concert",
+    "slug": "andre-rieu-s-2027-summer-concert",
     "previousSlugs": [],
     "certification": null
   }
