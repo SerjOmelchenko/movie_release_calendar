@@ -7687,6 +7687,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "718602": {
+    "title": "Canção de Outono",
+    "slug": "cancao-de-outono",
+    "previousSlugs": [],
+    "certification": null
+  },
   "718833": {
     "title": "Bokshi",
     "slug": "bokshi",
@@ -17138,6 +17144,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1237900": {
+    "title": "Squealers",
+    "slug": "squealers",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1237952": {
     "title": "Silent Partner",
     "slug": "silent-partner",
@@ -25671,6 +25683,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1380088": {
+    "title": "Brides",
+    "slug": "brides",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1380163": {
     "title": "Pendulum",
     "slug": "pendulum",
@@ -29099,6 +29117,12 @@
       "les-parfait-s",
       "les-parfait-s-arnaques-en-famille"
     ],
+    "certification": null
+  },
+  "1421434": {
+    "title": "Gummibär & Friends: Operation Cotton Candy",
+    "slug": "gummibar-friends-operation-cotton-candy",
+    "previousSlugs": [],
     "certification": null
   },
   "1421539": {
@@ -38421,6 +38445,12 @@
   "1503771": {
     "title": "The Beauty of Errors",
     "slug": "the-beauty-of-errors",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1503865": {
+    "title": "Marilyn Minter: Pretty/Dirty",
+    "slug": "marilyn-minter-pretty-dirty",
     "previousSlugs": [],
     "certification": null
   },
@@ -50633,6 +50663,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1586969": {
+    "title": "The Lonely Woman",
+    "slug": "the-lonely-woman",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1586976": {
     "title": "Maggie Makes a Cherry Pie",
     "slug": "maggie-makes-a-cherry-pie",
@@ -58580,6 +58616,12 @@
   "1620662": {
     "title": "The Champs",
     "slug": "the-champs",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1620665": {
+    "title": "Faceless",
+    "slug": "faceless-2027",
     "previousSlugs": [],
     "certification": null
   },
@@ -111766,9 +111808,11 @@
     "certification": null
   },
   "1731115": {
-    "title": "De bovenburen",
+    "title": "De Bovenburen",
     "slug": "de-bovenburen",
-    "previousSlugs": [],
+    "previousSlugs": [
+      "de-bovenburen"
+    ],
     "certification": null
   },
   "1731119": {
@@ -113885,6 +113929,12 @@
   "1736195": {
     "title": "The House",
     "slug": "the-house",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1736201": {
+    "title": "Our Julie",
+    "slug": "our-julie",
     "previousSlugs": [],
     "certification": null
   },
@@ -125897,9 +125947,11 @@
     "certification": null
   },
   "1760714": {
-    "title": "Os Crentes",
-    "slug": "os-crentes",
-    "previousSlugs": [],
+    "title": "The Faithful Gathering",
+    "slug": "the-faithful-gathering",
+    "previousSlugs": [
+      "os-crentes"
+    ],
     "certification": null
   },
   "1760743": {
@@ -129314,6 +129366,12 @@
   "1769454": {
     "title": "never mind, everything's okay.",
     "slug": "never-mind-everything-s-okay",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1769479": {
+    "title": "Verano",
+    "slug": "verano",
     "previousSlugs": [],
     "certification": null
   },
@@ -134105,6 +134163,12 @@
   "1780903": {
     "title": "Iron Sharpens Iron: M11 Training Group Documentary",
     "slug": "iron-sharpens-iron-m11-training-group-documentary",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1780986": {
+    "title": "Чамкория",
+    "slug": "movie-1780986",
     "previousSlugs": [],
     "certification": null
   },
@@ -145944,9 +146008,11 @@
     "certification": null
   },
   "1810158": {
-    "title": "心迷宫之三重罪",
-    "slug": "movie-1810158",
-    "previousSlugs": [],
+    "title": "The Coffin Swap",
+    "slug": "the-coffin-swap",
+    "previousSlugs": [
+      "movie-1810158"
+    ],
     "certification": null
   },
   "1810170": {
@@ -156752,6 +156818,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1868482": {
+    "title": "Transcendent",
+    "slug": "transcendent",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1868953": {
     "title": "Stille zwischen uns",
     "slug": "stille-zwischen-uns",
@@ -157035,9 +157107,11 @@
     "certification": null
   },
   "1872421": {
-    "title": "我家有个孙悟空",
-    "slug": "movie-1872421",
-    "previousSlugs": [],
+    "title": "My Family Has a Sun Wukong",
+    "slug": "my-family-has-a-sun-wukong",
+    "previousSlugs": [
+      "movie-1872421"
+    ],
     "certification": null
   },
   "1872567": {
@@ -157261,6 +157335,12 @@
   "1873135": {
     "title": "La Vénus électrique",
     "slug": "la-venus-electrique-2027",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1873137": {
+    "title": "It Comes Back",
+    "slug": "it-comes-back",
     "previousSlugs": [],
     "certification": null
   },
@@ -157657,9 +157737,11 @@
     "certification": null
   },
   "1875678": {
-    "title": "Zumbis Universitários",
-    "slug": "zumbis-universitarios",
-    "previousSlugs": [],
+    "title": "Zombie Univeristy",
+    "slug": "zombie-univeristy",
+    "previousSlugs": [
+      "zumbis-universitarios"
+    ],
     "certification": null
   },
   "1875688": {
@@ -157944,9 +158026,33 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1878759": {
+    "title": "Tupananchiskama - Até que nos encontremos novamente",
+    "slug": "tupananchiskama-ate-que-nos-encontremos-novamente",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1879181": {
+    "title": "Growing Dimmer",
+    "slug": "growing-dimmer",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1879213": {
     "title": "200 BREATHS",
     "slug": "200-breaths",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1879215": {
+    "title": "The Ashes of Power",
+    "slug": "the-ashes-of-power",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1879226": {
+    "title": "The Doctor On Duty Part2",
+    "slug": "the-doctor-on-duty-part2",
     "previousSlugs": [],
     "certification": null
   },
@@ -158079,9 +158185,11 @@
     "certification": null
   },
   "1881087": {
-    "title": "बुकी फूल",
-    "slug": "movie-1881087",
-    "previousSlugs": [],
+    "title": "Buki Phool",
+    "slug": "buki-phool",
+    "previousSlugs": [
+      "movie-1881087"
+    ],
     "certification": null
   },
   "1881100": {
@@ -158120,10 +158228,24 @@
     "previousSlugs": [],
     "certification": null
   },
-  "1881306": {
-    "title": "Intraterestru",
-    "slug": "intraterestru",
+  "1881253": {
+    "title": "Until the Stars Separate Us",
+    "slug": "until-the-stars-separate-us",
     "previousSlugs": [],
+    "certification": null
+  },
+  "1881265": {
+    "title": "Aporia",
+    "slug": "aporia",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1881306": {
+    "title": "Intraterestrial",
+    "slug": "intraterestrial",
+    "previousSlugs": [
+      "intraterestru"
+    ],
     "certification": null
   },
   "1881330": {
@@ -158157,8 +158279,142 @@
     "certification": null
   },
   "1881361": {
-    "title": "The Hermit II: Merry Cler-Monst-Mas",
-    "slug": "the-hermit-ii-merry-cler-monst-mas",
+    "title": "The Hermit II: Merry Clermonstre-Mas",
+    "slug": "the-hermit-ii-merry-clermonstre-mas",
+    "previousSlugs": [
+      "the-hermit-ii-merry-cler-monst-mas"
+    ],
+    "certification": null
+  },
+  "1881363": {
+    "title": "Artichoke Heart",
+    "slug": "artichoke-heart",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1881364": {
+    "title": "Shyam Sharan Me Aaja Re",
+    "slug": "shyam-sharan-me-aaja-re",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1881390": {
+    "title": "Dearest Mother",
+    "slug": "dearest-mother",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1881408": {
+    "title": "A Wieland Condition",
+    "slug": "a-wieland-condition",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1881416": {
+    "title": "Luca di Mert's Wielandstreifen Berserk",
+    "slug": "luca-di-mert-s-wielandstreifen-berserk",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1881426": {
+    "title": "Sandbox",
+    "slug": "sandbox",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1881455": {
+    "title": "Faye Halloway",
+    "slug": "faye-halloway",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1881569": {
+    "title": "Winter, Beijing, A Deliveryman",
+    "slug": "winter-beijing-a-deliveryman",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1881781": {
+    "title": "Vanvaas - A Ramayan Story",
+    "slug": "vanvaas-a-ramayan-story",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1881846": {
+    "title": "Tiger Bites Pig",
+    "slug": "tiger-bites-pig",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1882088": {
+    "title": "The Ones Who Stay",
+    "slug": "the-ones-who-stay-",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1882089": {
+    "title": "Numen",
+    "slug": "numen",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1882092": {
+    "title": "Ponto Riscado",
+    "slug": "ponto-riscado",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1882126": {
+    "title": "Run Amok",
+    "slug": "run-amok-",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1882149": {
+    "title": "Mind of My Own",
+    "slug": "mind-of-my-own",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1882254": {
+    "title": "Arjan Tina",
+    "slug": "arjan-tina",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1882381": {
+    "title": "Jai Sita",
+    "slug": "jai-sita",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1882441": {
+    "title": "Vietato ai minorati",
+    "slug": "vietato-ai-minorati",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1882476": {
+    "title": "Por desgracia",
+    "slug": "por-desgracia",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1882581": {
+    "title": "修学旅行で仲良くないグループに入りましたTHE MOVIE-卒業旅行-",
+    "slug": "the-movie",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1882588": {
+    "title": "Trompe l'oeil",
+    "slug": "trompe-l-oeil",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1882638": {
+    "title": "Lina",
+    "slug": "lina",
     "previousSlugs": [],
     "certification": null
   }
