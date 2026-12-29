@@ -2,9 +2,9 @@
 
 // Provider availability changes independently of a movie's cinema release.
 // Refresh the whole saved catalog, including movies outside discovery's window.
-const fs = require('node:fs');
 const path = require('node:path');
 const { extractProviders } = require('../assets/radar-core.js');
+const { loadMovies, saveMovies } = require('./movie-store.js');
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 const kinds = ['flatrate', 'free', 'ads', 'rent', 'buy'];
 
@@ -74,11 +74,11 @@ async function refreshProviders(movies, { apiKey, fetchImpl, pause = sleep, now 
 }
 
 async function main() {
-  const file = path.join(__dirname, '..', 'data', 'movies.json');
-  const movies = JSON.parse(fs.readFileSync(file, 'utf8'));
+  const dataDir = path.join(__dirname, '..', 'data');
+  const movies = loadMovies(dataDir);
   const summary = await refreshProviders(movies, { apiKey: process.env.TMDB_API_KEY });
   if (!summary.withListings) throw new Error('No viewing-provider listings were obtained; existing data was retained');
-  if (summary.refreshed) fs.writeFileSync(file, JSON.stringify(movies, null, 2));
+  if (summary.refreshed) saveMovies(dataDir, movies);
   if (summary.failed) process.exitCode = 1;
 }
 

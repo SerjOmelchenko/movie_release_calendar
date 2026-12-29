@@ -38,7 +38,7 @@ npm run generate
 
 The generator obtains credits, videos, release records and provider data in one appended movie-details request. Regional discovery uses theatrical release types and regional date bounds. Explicit release records are authoritative; withdrawn dates are not merged back from stale cache. On an individual network failure the previous movie snapshot is retained. Authentication errors stop API generation without replacing the existing dataset.
 
-`data/search-index.json` supplies cross-month discovery. `data/catalog/00.json` through `63.json` supply details and release histories, selected by movie ID modulo 64. The nightly and backfill workflows commit these alongside existing generated files.
+`data/search-index.json` supplies cross-month discovery. `data/catalog/00.json` through `63.json` supply details and release histories, selected by movie ID modulo 64. The nightly and backfill workflows commit these alongside existing generated files. `data/movies/00.json` through `15.json` hold the full saved dataset the generator works from (movie ID modulo 16; read and written only through `scripts/movie-store.js`). GitHub refuses files over 100 MB, so both workflows stop before pushing such a file and fail with a warning, after publishing, once any file passes 80 MB.
 
 Both dates and providers depend on source coverage. No service availability is inferred from a digital-release date. If the first enrichment has not run, provider sections show an honest unavailable state. Cached regeneration alone cannot fetch new provider data.
 

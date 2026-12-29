@@ -40,11 +40,19 @@ jobs:
           BACKFILL_FROM: ${{ inputs.backfill_from }}
         run: node scripts/generate.js
 
+      - name: Stop if a file is too large for GitHub to accept
+        run: node scripts/check-file-sizes.js 99
+
       - name: Commit and push if changed
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/manifest.json data/manifest-public.json data/movies.json data/hits.json data/date-history.json data/popularity-history.json data/search-index.json data/catalog/ data/calendar/ movie/ top-movies/ calendar/ releases/ sitemap.xml index.html
+          git add data/manifest.json data/manifest-public.json data/movies/ data/hits.json data/date-history.json data/popularity-history.json data/search-index.json data/catalog/ data/calendar/ movie/ top-movies/ calendar/ releases/ sitemap.xml index.html
           git diff --cached --quiet && echo "Nothing to commit" || \
             git commit -m "data: backfill from ${{ inputs.backfill_from }} ($(date -u +%Y-%m-%d))" && \
             git push
+
+      # Runs after publishing on purpose: the site is up to date, and the failed
+      # run sends an email while there is still time to act.
+      - name: Give early warning when a file passes 80 MB
+        run: node scripts/check-file-sizes.js 80
