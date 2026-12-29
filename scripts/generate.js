@@ -4,13 +4,13 @@ const fs   = require('fs');
 const path = require('path');
 const RadarCore = require('../assets/radar-core.js');
 const { buildCatalog } = require('./build-catalog.js');
+const { loadMovies, saveMovies } = require('./movie-store.js');
 
 const API_KEY  = process.env.TMDB_API_KEY || '';
 const BASE_URL = 'https://api.themoviedb.org/3';
 
 const DATA_DIR      = path.join(__dirname, '..', 'data');
 const MANIFEST_PATH = path.join(DATA_DIR, 'manifest.json');
-const MOVIES_PATH   = path.join(DATA_DIR, 'movies.json');
 const MOVIE_DIR     = path.join(__dirname, '..', 'movie');
 const CALENDAR_DIR  = path.join(DATA_DIR, 'calendar');
 const TOP_MOVIES_DIR = path.join(__dirname, '..', 'top-movies');
@@ -2033,7 +2033,7 @@ async function main() {
   let hitsByCountry, hitRanks, globalHitIds;
 
   if (process.env.REGEN_ONLY === '1') {
-    detailedMovies = loadJSON(MOVIES_PATH, []);
+    detailedMovies = loadMovies(DATA_DIR);
     const filterFrom = process.env.DATE_FROM || null;
     const filterTo   = process.env.DATE_TO   || null;
     if (filterFrom || filterTo) {
@@ -2049,7 +2049,7 @@ async function main() {
     const todayBoot = new Date().toISOString().slice(0, 10);
     for (const m of detailedMovies) { if (!m.dataUpdatedAt) m.dataUpdatedAt = todayBoot; }
 
-    // Reconstruct calendarData + detailsMap from existing movies.json so we can
+    // Reconstruct calendarData + detailsMap from the saved movies so we can
     // (re-)compute hits and (re-)build the per-country calendar JSON files.
     // Limit the months to the same -1 → +12 window the full-fetch branch uses,
     // otherwise stale countryReleases entries pull in long-ago / far-future
@@ -2086,7 +2086,7 @@ async function main() {
     accumulateHits(hitsByCountry, globalHitIds);
     promoteTopMoviesToHits(detailedMovies, globalHitIds);
     const moviesById = {};
-    for (const m of loadJSON(MOVIES_PATH, [])) moviesById[m.id] = m;
+    for (const m of loadMovies(DATA_DIR)) moviesById[m.id] = m;
     hitRanks = computeFinalRanks(hitsByCountry, moviesById);
     persistHits(hitsByCountry, globalHitIds, hitRanks);
     buildCalendarFiles(calendarData, detailsMap, hitsByCountry, globalHitIds, hitRanks);
@@ -2167,12 +2167,12 @@ async function main() {
 
     // Backfill optimisation: when running with BACKFILL_FROM, skip the 3-call
     // detail fetch for any historical movie we already have cached in
-    // movies.json AND whose release falls outside the standard -1 → +12
+    // data/movies/ AND whose release falls outside the standard -1 → +12
     // refresh window. The standard window's movies still get fresh details
     // every run so popularity / ratings stay current.
     const isBackfill = !!process.env.BACKFILL_FROM;
     const existingMovieMap = {};
-    for (const m of loadJSON(MOVIES_PATH, [])) existingMovieMap[m.id] = m;
+    for (const m of loadMovies(DATA_DIR)) existingMovieMap[m.id] = m;
 
     const freshWindowMonths = new Set();
     for (let offset = -1; offset <= 12; offset++) {
@@ -2194,7 +2194,7 @@ async function main() {
     });
     const idsToReuse = movieIdArr.filter(id => !idsToFetch.includes(id));
     for (const id of idsToReuse) detailsMap[id] = existingMovieMap[id];
-    if (isBackfill) console.log(`Backfill detail-fetch plan: ${idsToFetch.length} fresh + ${idsToReuse.length} reused from movies.json`);
+    if (isBackfill) console.log(`Backfill detail-fetch plan: ${idsToFetch.length} fresh + ${idsToReuse.length} reused from saved data`);
 
     for (let i = 0; i < idsToFetch.length; i += BATCH) {
       const batch = idsToFetch.slice(i, i + BATCH);
@@ -2281,7 +2281,7 @@ async function main() {
       console.log(`date-history.json updated (${changeCount} change(s) recorded tonight)`);
     }
 
-    // Accumulate movies.json: merge freshly-fetched details over the existing
+    // Accumulate data/movies/: merge freshly-fetched details over the existing
     // dataset so historical movies that rolled out of the fetch window keep
     // their last-known data instead of disappearing. This is what lets us
     // keep all hit pages alive forever even though we only re-fetch the
@@ -2291,7 +2291,7 @@ async function main() {
     for (const m of detailedMovies)                  accumulatedMap[m.id] = m;
     const freshCount = detailedMovies.length;
     detailedMovies = Object.values(accumulatedMap);
-    console.log(`Accumulated movies.json: ${freshCount} fresh + ${detailedMovies.length - freshCount} historical = ${detailedMovies.length} total`);
+    console.log(`Accumulated movies: ${freshCount} fresh + ${detailedMovies.length - freshCount} historical = ${detailedMovies.length} total`);
 
     // Assign slugs first so buildCalendarFiles can embed them
     assignSlugs(detailedMovies, manifest);
@@ -2316,14 +2316,14 @@ async function main() {
     fs.writeFileSync(MANIFEST_PATH, JSON.stringify(manifest, null, 2));
     console.log('manifest.json saved');
 
-    fs.writeFileSync(MOVIES_PATH, JSON.stringify(detailedMovies, null, 2));
-    console.log(`movies.json saved (${detailedMovies.length} movies)`);
+    saveMovies(DATA_DIR, detailedMovies);
+    console.log(`data/movies/ saved (${detailedMovies.length} movies)`);
   }
 
   // Write the slim public manifest the browser uses for slug lookups + certifications.
   writePublicManifest(manifest, globalHitIds);
 
-  const allMovies = process.env.REGEN_ONLY === '1' ? loadJSON(MOVIES_PATH, []) : detailedMovies;
+  const allMovies = process.env.REGEN_ONLY === '1' ? loadMovies(DATA_DIR) : detailedMovies;
   const pageCtx = {
     rankInfo:         buildRankInfo(hitRanks),
     globalMonthRanks: buildGlobalMonthRanks(allMovies),

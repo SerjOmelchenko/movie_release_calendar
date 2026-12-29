@@ -5,6 +5,7 @@ const fs=require('node:fs');
 const path=require('node:path');
 const {fetchMovieDetails}=require('./generate.js');
 const C=require('../assets/radar-core.js');
+const {loadMovies,saveMovies}=require('./movie-store.js');
 async function main(){
   if(process.argv.includes('--check')){
     try { const movie=await fetchMovieDetails(1423191);console.log(JSON.stringify({releaseDataVersion:movie.releaseDataVersion,countries:Object.keys(movie.countryReleases).length,providerCountries:Object.keys(movie.watchProviders||{}).length})); }
@@ -12,7 +13,7 @@ async function main(){
     return;
   }
   const dir=path.join(__dirname,'..','data');
-  const movies=JSON.parse(fs.readFileSync(path.join(dir,'movies.json')));
+  const movies=loadMovies(dir);
   const hits=new Set(JSON.parse(fs.readFileSync(path.join(dir,'hits.json'))).globalHitIds);
   const requested=process.argv.slice(2).map(Number).filter(Number.isSafeInteger);
   const targets=movies.filter(m=>requested.length?requested.includes(m.id):hits.has(m.id));
@@ -30,7 +31,7 @@ async function main(){
     });
     if((i+10)%100===0)console.log(`${Math.min(i+10,targets.length)}/${targets.length} processed (${done} updated; ${failed} failed)`);
   }
-  fs.writeFileSync(path.join(dir,'movies.json'),JSON.stringify(movies,null,2));
+  saveMovies(dir,movies);
   fs.writeFileSync(path.join(dir,'date-history.json'),JSON.stringify(history));
   console.log(JSON.stringify({updated:done,providerResponses:providers,failed}));
   if(failed)process.exitCode=1;
