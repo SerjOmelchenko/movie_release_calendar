@@ -1403,6 +1403,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "6644": {
+    "title": "El Dorado",
+    "slug": "el-dorado",
+    "previousSlugs": [],
+    "certification": null
+  },
   "7006": {
     "title": "White Noise 2: The Light",
     "slug": "white-noise-2-the-light",
@@ -13217,6 +13223,12 @@
   "1118231": {
     "title": "HOPING FOR FREEDOM",
     "slug": "hoping-for-freedom",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1118424": {
+    "title": "Control",
+    "slug": "control-2027",
     "previousSlugs": [],
     "certification": null
   },
@@ -33668,9 +33680,11 @@
     "certification": null
   },
   "1459622": {
-    "title": "Nous l'orchestre de Paris",
-    "slug": "nous-l-orchestre-de-paris",
-    "previousSlugs": [],
+    "title": "We Are The Orchestra",
+    "slug": "we-are-the-orchestra",
+    "previousSlugs": [
+      "nous-l-orchestre-de-paris"
+    ],
     "certification": null
   },
   "1459737": {
@@ -39147,6 +39161,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1506298": {
+    "title": "Condorito Alcalde",
+    "slug": "condorito-alcalde",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1506323": {
     "title": "Minnie’s Midnight Massacre",
     "slug": "minnie-s-midnight-massacre",
@@ -42469,9 +42489,11 @@
     "certification": null
   },
   "1529849": {
-    "title": "Yesterday the Eye Didn’t Sleep",
+    "title": "Yesterday the Eye Didn't Sleep",
     "slug": "yesterday-the-eye-didn-t-sleep",
-    "previousSlugs": [],
+    "previousSlugs": [
+      "yesterday-the-eye-didn-t-sleep"
+    ],
     "certification": null
   },
   "1529851": {
@@ -55847,9 +55869,11 @@
     "certification": null
   },
   "1607851": {
-    "title": "Tonic 2",
-    "slug": "tonic-2",
-    "previousSlugs": [],
+    "title": "Chander Pahare Tonic",
+    "slug": "chander-pahare-tonic",
+    "previousSlugs": [
+      "tonic-2"
+    ],
     "certification": null
   },
   "1607926": {
@@ -67505,11 +67529,12 @@
     "certification": null
   },
   "1638373": {
-    "title": "Satranga",
-    "slug": "satranga",
+    "title": "Tu Aa Bhi Ja",
+    "slug": "tu-aa-bhi-ja",
     "previousSlugs": [
       "untitled-1638373",
-      "untitled-ahaan-aneet-mohit-suri-film"
+      "untitled-ahaan-aneet-mohit-suri-film",
+      "satranga"
     ],
     "certification": null
   },
@@ -83450,6 +83475,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1659624": {
+    "title": "Facade",
+    "slug": "facade-2026",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1659626": {
     "title": "Do you see yourself?",
     "slug": "do-you-see-yourself",
@@ -91507,6 +91538,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1688096": {
+    "title": "Heritage",
+    "slug": "heritage-2027",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1688102": {
     "title": "Madison and Skylar",
     "slug": "madison-and-skylar",
@@ -98450,6 +98487,12 @@
   "1703947": {
     "title": "annually",
     "slug": "annually",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1703959": {
+    "title": "The Wolf",
+    "slug": "the-wolf-2027",
     "previousSlugs": [],
     "certification": null
   },
@@ -105517,6 +105560,12 @@
   "1717715": {
     "title": "Window.Water.Raining.Moving.Landscape.",
     "slug": "window-water-raining-moving-landscape",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1717720": {
+    "title": "Kosmiczna Zagłada: Film",
+    "slug": "kosmiczna-zag-ada-film",
     "previousSlugs": [],
     "certification": null
   },
@@ -115087,6 +115136,12 @@
   "1735981": {
     "title": "The Craft",
     "slug": "the-craft",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1735985": {
+    "title": "Southern Peasants",
+    "slug": "southern-peasants",
     "previousSlugs": [],
     "certification": null
   },
@@ -126003,6 +126058,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1757817": {
+    "title": "Oisin Devins:God of Everything",
+    "slug": "oisin-devins-god-of-everything",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1757829": {
     "title": "Gloss",
     "slug": "gloss",
@@ -128085,6 +128146,12 @@
   "1763541": {
     "title": "SHIFT",
     "slug": "shift-2026",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1763546": {
+    "title": "Spordha",
+    "slug": "spordha",
     "previousSlugs": [],
     "certification": null
   },
@@ -153364,6 +153431,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1827372": {
+    "title": "Beleza Mediana",
+    "slug": "beleza-mediana",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1827374": {
     "title": "Augusto!!",
     "slug": "augusto",
@@ -158691,6 +158764,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1862613": {
+    "title": "Parasocial Fixation",
+    "slug": "parasocial-fixation",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1862675": {
     "title": "Året der gak",
     "slug": "aret-der-gak",
@@ -158780,6 +158859,12 @@
   "1863177": {
     "title": "EVE x Marvelous",
     "slug": "eve-x-marvelous",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1863183": {
+    "title": "Vortex",
+    "slug": "vortex",
     "previousSlugs": [],
     "certification": null
   },
@@ -158952,9 +159037,11 @@
     "certification": null
   },
   "1865595": {
-    "title": "My Stupid Boss 3",
-    "slug": "my-stupid-boss-3",
-    "previousSlugs": [],
+    "title": "My Stupid Boss 3: Asal Muasal",
+    "slug": "my-stupid-boss-3-asal-muasal",
+    "previousSlugs": [
+      "my-stupid-boss-3"
+    ],
     "certification": null
   },
   "1865598": {
@@ -159567,6 +159654,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1872859": {
+    "title": "Clocked Out",
+    "slug": "clocked-out",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1872903": {
     "title": "Sur la trace des Indiens des Caraïbes",
     "slug": "sur-la-trace-des-indiens-des-caraibes",
@@ -159747,6 +159840,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1873068": {
+    "title": "KELLY",
+    "slug": "kelly",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1873069": {
     "title": "Master Thief",
     "slug": "master-thief",
@@ -159830,6 +159929,12 @@
   "1873194": {
     "title": "Thebes: The Musical",
     "slug": "thebes-the-musical",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1873230": {
+    "title": "Gravekeeper",
+    "slug": "gravekeeper",
     "previousSlugs": [],
     "certification": null
   },
@@ -160371,6 +160476,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1875867": {
+    "title": "A Fresta",
+    "slug": "a-fresta",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1875896": {
     "title": "Loud",
     "slug": "loud",
@@ -160767,6 +160878,18 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1879670": {
+    "title": "Roman Doduik - Adorable",
+    "slug": "roman-doduik-adorable",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1879700": {
+    "title": "Bisik",
+    "slug": "bisik",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1879702": {
     "title": "Hin",
     "slug": "hin",
@@ -160858,6 +160981,12 @@
   "1879945": {
     "title": "Trooper: Rădăcini de dor",
     "slug": "trooper-radacini-de-dor",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1879952": {
+    "title": "Brace Yourself",
+    "slug": "brace-yourself",
     "previousSlugs": [],
     "certification": null
   },
@@ -160978,6 +161107,12 @@
   "1880326": {
     "title": "Miner",
     "slug": "miner",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1880328": {
+    "title": "The Battle of Chiaraje",
+    "slug": "the-battle-of-chiaraje",
     "previousSlugs": [],
     "certification": null
   },
@@ -161554,6 +161689,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1883770": {
+    "title": "Ata Demirer Gazinosu 2",
+    "slug": "ata-demirer-gazinosu-2",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1883909": {
     "title": "Daniel Saves Christmas",
     "slug": "daniel-saves-christmas",
@@ -161800,6 +161941,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1884953": {
+    "title": "Especial de Verão Katy Perry",
+    "slug": "especial-de-verao-katy-perry",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1884991": {
     "title": "永嘉太守谢灵运",
     "slug": "movie-1884991",
@@ -161899,6 +162046,12 @@
   "1885953": {
     "title": "AEW Worlds End 2026: The Buy In",
     "slug": "aew-worlds-end-2026-the-buy-in",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1885954": {
+    "title": "Sunglasses at Night",
+    "slug": "sunglasses-at-night",
     "previousSlugs": [],
     "certification": null
   },
@@ -162476,9 +162629,27 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1888026": {
+    "title": "Momente",
+    "slug": "momente",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1888059": {
+    "title": "Memories of the Present",
+    "slug": "memories-of-the-present",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1888075": {
     "title": "SALUDOS...",
     "slug": "saludos",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1888088": {
+    "title": "A Vingança da Bruxa",
+    "slug": "a-vinganca-da-bruxa",
     "previousSlugs": [],
     "certification": null
   },
@@ -162653,6 +162824,12 @@
   "1888603": {
     "title": "Baawri",
     "slug": "baawri",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1888620": {
+    "title": "Durchschlag",
+    "slug": "durchschlag",
     "previousSlugs": [],
     "certification": null
   },
@@ -162938,6 +163115,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1889683": {
+    "title": "Krampus Eve",
+    "slug": "krampus-eve",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1889716": {
     "title": "The Cleaner: Death in the Dolomites",
     "slug": "the-cleaner-death-in-the-dolomites",
@@ -163049,6 +163232,12 @@
   "1889995": {
     "title": "Buried in Barstow: The Reckoning",
     "slug": "buried-in-barstow-the-reckoning",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1890040": {
+    "title": "Johnny Hallyday : À jamais dans nos cœurs",
+    "slug": "johnny-hallyday-a-jamais-dans-nos-c-urs",
     "previousSlugs": [],
     "certification": null
   },
@@ -163601,9 +163790,11 @@
     "certification": null
   },
   "1892333": {
-    "title": "Breaking the Machine: Making the Hunger Games: Sunrise on the Reaping",
+    "title": "Breaking the Machine: Making The Hunger Games: Sunrise on the Reaping",
     "slug": "breaking-the-machine-making-the-hunger-games-sunrise-on-the-reaping",
-    "previousSlugs": [],
+    "previousSlugs": [
+      "breaking-the-machine-making-the-hunger-games-sunrise-on-the-reaping"
+    ],
     "certification": null
   },
   "1892341": {
@@ -163772,6 +163963,12 @@
     "previousSlugs": [],
     "certification": null
   },
+  "1893747": {
+    "title": "OUTAGE",
+    "slug": "outage",
+    "previousSlugs": [],
+    "certification": null
+  },
   "1893765": {
     "title": "Hasan vs Ronny",
     "slug": "hasan-vs-ronny",
@@ -163805,6 +164002,12 @@
   "1893986": {
     "title": "Opoku",
     "slug": "opoku",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1894004": {
+    "title": "Histórias do Inumano",
+    "slug": "historias-do-inumano",
     "previousSlugs": [],
     "certification": null
   },
@@ -163903,6 +164106,90 @@
   "1894744": {
     "title": "Absence",
     "slug": "absence-",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1894757": {
+    "title": "Deathtrap",
+    "slug": "deathtrap",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1894759": {
+    "title": "Chander Pahare Tonic",
+    "slug": "chander-pahare-tonic-2027",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1894946": {
+    "title": "The Gods Below",
+    "slug": "the-gods-below",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1894977": {
+    "title": "The Perfect Gift",
+    "slug": "the-perfect-gift",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1895037": {
+    "title": "The New World Friendly Furniture",
+    "slug": "the-new-world-friendly-furniture",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1895179": {
+    "title": "Strikepoint Havoc",
+    "slug": "strikepoint-havoc",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1895254": {
+    "title": "CHIDDI 2020",
+    "slug": "chiddi-2020",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1895307": {
+    "title": "Museo Fantástico Zombies",
+    "slug": "museo-fantastico-zombies",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1895326": {
+    "title": "Postcode loterij in de ring s2",
+    "slug": "postcode-loterij-in-de-ring-s2",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1895368": {
+    "title": "Deadly Secrets in Wine Country",
+    "slug": "deadly-secrets-in-wine-country",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1895387": {
+    "title": "Musical Touken Ranbu: Ai de Saku Hana",
+    "slug": "musical-touken-ranbu-ai-de-saku-hana",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1895425": {
+    "title": "The Deranged Guitarist",
+    "slug": "the-deranged-guitarist",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1895430": {
+    "title": "The Deranged Pianist",
+    "slug": "the-deranged-pianist",
+    "previousSlugs": [],
+    "certification": null
+  },
+  "1895605": {
+    "title": "三川镇秘事",
+    "slug": "movie-1895605",
     "previousSlugs": [],
     "certification": null
   }
